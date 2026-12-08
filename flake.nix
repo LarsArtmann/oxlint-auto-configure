@@ -56,7 +56,7 @@
 
       go-standard = {
         pname = "oxlint-auto-configure";
-        vendorHash = "sha256-mqwMu6tA0T6jGlXOlB9MqQ0ALORKhOd9jeJBBHmvKKg=";
+        vendorHash = "sha256-APu2ZsKB4wsdSWB/6eRPSy5wrw8tatrolB9M+60cuUM=";
         description = "Auto-generate optimal .oxlintrc.json configurations";
         enableCheck = false;
         subPackages = [ "cmd/oxlint-auto-configure" ];
