@@ -78,16 +78,16 @@
     "go-finding": {
       "flake": false,
       "locked": {
-        "lastModified": 1790100510,
-        "narHash": "sha256-9SIzXztAkNlCKIKmnHS9XldwPJZmcijr9Re0x5LSn0Y=",
+        "lastModified": 1795373463,
+        "narHash": "sha256-MBTRe9iaieoS/hlHiE5FeyZfrJ88ZUNPVZaJ8Nqvsak=",
         "owner": "LarsArtmann",
         "repo": "go-finding",
-        "rev": "450824e9783d2ac74f04a388f178573f7ca953e6",
+        "rev": "5f568e058a15221ac198d378a1d907231451edf0",
         "type": "github"
       },
       "original": {
         "owner": "LarsArtmann",
-        "ref": "v1.13.0",
+        "ref": "v1.16.0",
         "repo": "go-finding",
         "type": "github"
       }
@@ -135,16 +135,16 @@
     "linter-autoconfigure-sdk": {
       "flake": false,
       "locked": {
-        "lastModified": 1790138313,
-        "narHash": "sha256-Zusj9j9KyLO2mH+LI2v+1M46QLFvs7VdRrbdgSQMF0Y=",
+        "lastModified": 1795569002,
+        "narHash": "sha256-1ruX0SGzjtDVYl50xuFr5u5fJvmunEHR3Z9IeZG6GC4=",
         "owner": "LarsArtmann",
         "repo": "linter-autoconfigure-sdk",
-        "rev": "35c2e7ee0673b47513924566702a1562cbba5fc3",
+        "rev": "68b6acc6cd119a9dad0aa37c4e3c7fba7af12f2d",
         "type": "github"
       },
       "original": {
         "owner": "LarsArtmann",
-        "ref": "v0.6.0",
+        "ref": "v0.9.0",
         "repo": "linter-autoconfigure-sdk",
         "type": "github"
       }

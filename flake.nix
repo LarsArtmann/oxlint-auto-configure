@@ -25,12 +25,12 @@
     };
 
     go-finding = {
-      url = "github:LarsArtmann/go-finding/v1.13.0";
+      url = "github:LarsArtmann/go-finding/v1.16.0";
       flake = false;
     };
 
     linter-autoconfigure-sdk = {
-      url = "github:LarsArtmann/linter-autoconfigure-sdk/v0.6.0";
+      url = "github:LarsArtmann/linter-autoconfigure-sdk/v0.9.0";
       flake = false;
     };
 
